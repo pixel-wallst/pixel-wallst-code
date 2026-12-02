@@ -7,7 +7,7 @@
 pip install requests pandas matplotlib
 # SEC 規定要附上自己的名字和 email
 export SEC_USER_AGENT="你的名字 your@email.com"
-python ep1/教學程式_ep1.py
+cd financial-statements && python ep1/教學程式_ep1.py
 ```
 
 | 集數 | 程式 | 內容 |
