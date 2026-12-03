@@ -23,7 +23,7 @@ def series(facts, tag, months):
     days = (pd.to_datetime(rows.end) - pd.to_datetime(rows.start)).dt.days
     rows = rows[(days > 350) if months == 12 else (days.between(80, 100))]
     rows = rows.sort_values("filed").drop_duplicates("end", keep="last")
-    return rows.set_index("end")["val"] / 1e9                   # 換成十億美元
+    return rows.set_index("end")["val"].sort_index() / 1e9      # 換成十億美元、照日期排
 
 
 # ① Apple：十年營收、淨利
